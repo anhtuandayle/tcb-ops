@@ -5,9 +5,9 @@ bai2.html ok
 topi.html ok
 vne-offline.json ok
 vne-online.json ok
-▶ python3 -I cap-nhat.py dung 05/12/2026
-bai1 276 ô sửa, 30 ô theo kỳ hạn gần nhất, 0 ô trường hợp B, 0 số ngoài bảng, đổi ngày/tháng: ['Tiêu đề: 04/12/2026 → 05/12/2026', 'Sapo: 04/12/2026 → 05/12/2026', 'Ngày đăng: 04/12/2026 → 05/12/2026']
-bai2 15 ô sửa, 5 ô theo kỳ hạn gần nhất, 0 ô trường hợp B, 0 số ngoài bảng, đổi ngày/tháng: ['Tiêu đề: 04/12/2026 → 05/12/2026', 'Sapo: 04/12/2026 → 05/12/2026', 'Ngày đăng: 04/12/2026 → 05/12/2026']
+▶ python3 -I cap-nhat.py dung 06/12/2026
+bai1 276 ô sửa, 30 ô theo kỳ hạn gần nhất, 0 ô trường hợp B, 0 số ngoài bảng, đổi ngày/tháng: ['Tiêu đề: 05/12/2026 → 06/12/2026', 'Sapo: 05/12/2026 → 06/12/2026', 'Ngày đăng: 05/12/2026 → 06/12/2026']
+bai2 15 ô sửa, 5 ô theo kỳ hạn gần nhất, 0 ô trường hợp B, 0 số ngoài bảng, đổi ngày/tháng: ['Tiêu đề: 05/12/2026 → 06/12/2026', 'Sapo: 05/12/2026 → 06/12/2026', 'Ngày đăng: 05/12/2026 → 06/12/2026']
   cần duyệt: Bảng Tại quầy – VPBank: 36 tháng (5.3, Topi) thấp hơn hẳn 24 tháng (6.4, Topi) – số bất thường trên nguồn, vẫn điền theo nguồn.
   cần duyệt: Bảng Tại quầy – VIB: 18 tháng (5.2, Topi) thấp hơn hẳn 12 tháng (6.5, VnExpress) – số bất thường trên nguồn, vẫn điền theo nguồn.
   cần duyệt: Bảng Online – VPBank: 36 tháng (5.5, Topi) thấp hơn hẳn 24 tháng (6.6, Topi) – số bất thường trên nguồn, vẫn điền theo nguồn.
@@ -20,5 +20,5 @@ bai2 15 ô sửa, 5 ô theo kỳ hạn gần nhất, 0 ô trường hợp B, 0 s
   cần duyệt: Ngoài bảng – "Thông thường lãi suất gửi tiết kiệm online sẽ cao hơn lãi suất gửi tiết kiệm tại quầy từ 0.1 - 0.4%/năm.": khoảng chênh online − tại quầy không tính gọn được từ 2 bảng mới: 224 cặp ngân hàng–kỳ hạn, online cao hơn 166, bằng 50, thấp hơn 8; chênh từ -0.3 đến 3.6, nửa giữa 0–0.5 điểm %. Giữ nguyên.
   cần duyệt: Ngoài bảng – "Ưu tiên gửi tiết kiệm online: Các khoản tiết kiệm online thường có lãi suất cao hơn gửi tại quầy khoảng 0.1 -…": khoảng chênh online − tại quầy không tính gọn được từ 2 bảng mới: 224 cặp ngân hàng–kỳ hạn, online cao hơn 166, bằng 50, thấp hơn 8; chênh từ -0.3 đến 3.6, nửa giữa 0–0.5 điểm %. Giữ nguyên.
   cần duyệt: Ngoài bảng – "Có, lãi suất gửi tiết kiệm trực tuyến ở đa số ngân hàng thường cao hơn gửi tại quầy khoảng 0.1 - 0.4%/năm.": chưa có cách tính tự động cho câu dạng này, giữ nguyên.
-bai1 Lãi suất tiết kiệm Techcombank – 05/12/2026: 0 bảng lãi suất
-XONG lai-suat-1 ngày 05/12/2026
+bai1 Lãi suất tiết kiệm Techcombank – 06/12/2026: 0 bảng lãi suất
+XONG lai-suat-1 ngày 06/12/2026
