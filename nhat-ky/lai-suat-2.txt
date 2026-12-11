@@ -5,7 +5,7 @@ bai2.html ok
 topi.html ok
 vne-offline.json ok
 vne-online.json ok
-▶ python3 -I cap-nhat.py dung 11/12/2026
+▶ python3 -I cap-nhat.py dung 12/12/2026
 bai1 278 ô sửa, 30 ô theo kỳ hạn gần nhất, 0 ô trường hợp B, 0 số ngoài bảng, đổi ngày/tháng: []
 bai2 15 ô sửa, 5 ô theo kỳ hạn gần nhất, 0 ô trường hợp B, 0 số ngoài bảng, đổi ngày/tháng: []
   cần duyệt: Bảng Online – Agribank: Topi không có ngân hàng này ở bảng online → kỳ hạn 18, 24, 36 tháng lấy theo kỳ hạn gần nhất.
@@ -18,5 +18,5 @@ bai2 15 ô sửa, 5 ô theo kỳ hạn gần nhất, 0 ô trường hợp B, 0 s
   cần duyệt: Ngoài bảng – "Năm | Lãi suất %/năm | Cách tính lãi | Số tiền lãi nhận được": bảng ví dụ có 5 ô lãi suất (5.55) cùng các số tiền tính theo đó – lãi suất Techcombank, chỉ sửa theo techcombank.com, giữ nguyên.
   cần duyệt: Ngoài bảng – "Lưu ý: Lãi suất không kỳ hạn dao động từ 0.05%/năm đến tối đa 0.5%/năm (theo Quyết định 1121/QĐ-NHNN năm 2023…": mức lãi suất gắn với văn bản pháp luật – chỉ sửa theo nguồn chính thức về văn bản đó, giữ nguyên.
   cần duyệt: Ngoài bảng – "Lãi suất không kỳ hạn dao động từ 0.05%/năm đến tối đa 0.5%/năm theo Quyết định 1121/QĐ-NHNN năm 2023.": mức lãi suất gắn với văn bản pháp luật – chỉ sửa theo nguồn chính thức về văn bản đó, giữ nguyên.
-bai1 Cách tính lãi suất tiền gửi tiết kiệm Techcombank – 11/12/2026: 0 bảng lãi suất
-XONG lai-suat-2 ngày 11/12/2026
+bai1 Cách tính lãi suất tiền gửi tiết kiệm Techcombank – 12/12/2026: 0 bảng lãi suất
+XONG lai-suat-2 ngày 12/12/2026
